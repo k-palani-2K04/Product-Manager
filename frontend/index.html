@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Product App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Product Manager</h1>
+
+    <form id="productForm" class="card">
+      <input type="text" name="name" placeholder="Product Name" required />
+      <input type="number" name="price" placeholder="Price (₹)" required />
+      <input type="file" name="image" required />
+      <button type="submit">Add Product</button>
+    </form>
+
+    <div id="products" class="grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
